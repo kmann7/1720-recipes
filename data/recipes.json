@@ -1,0 +1,152 @@
+[
+    {
+        "title": "Campfire Breakfast Hash",
+        "image": "images/campfire-breakfast-hash.webp",
+        "ingredients": [
+            "2 medium potatoes, cut into 1/2-inch cubes",
+            "2 tablespoons olive oil",
+            "1/2 onion, diced",
+            "1 bell pepper, diced",
+            "1 can (15 ounces) black beans, drained and rinsed",
+            "1/2 teaspoon smoked paprika",
+            "1/4 teaspoon salt",
+            "2 tablespoons water"
+        ],
+        "directions": [
+            "Heat the oil in a covered skillet over medium heat on a camp stove or cooking grate.",
+            "Add the potatoes and water. Cover and cook for 12 to 15 minutes, stirring occasionally, until nearly tender. Add a splash of water if the skillet becomes dry.",
+            "Add the onion, bell pepper, paprika, and salt. Cook uncovered for 8 to 10 minutes, stirring, until the potatoes are tender and lightly browned.",
+            "Stir in the black beans and cook for another 3 to 5 minutes, until hot throughout. Serve warm."
+        ]
+    },
+    {
+        "title": "Skillet Pancakes",
+        "image": "images/skillet-pancakes.webp",
+        "ingredients": [
+            "1 cup complete pancake mix that only requires water",
+            "Water, in the amount listed on the pancake mix package",
+            "1 tablespoon vegetable oil",
+            "2 tablespoons maple syrup"
+        ],
+        "directions": [
+            "Combine the pancake mix and the package's recommended amount of water in a bowl. Stir just until combined.",
+            "Heat a skillet over medium-low heat and brush it with a little oil.",
+            "Pour about 1/4 cup of batter into the skillet for each pancake. Cook until bubbles appear and the edges begin to set, about 2 to 3 minutes.",
+            "Flip and cook for 1 to 2 more minutes, until golden and cooked through. Repeat with the remaining batter and oil.",
+            "Serve with maple syrup."
+        ]
+    },
+    {
+        "title": "Breakfast Burritos",
+        "image": "images/breakfast-burritos.webp",
+        "ingredients": [
+            "1 tablespoon vegetable oil",
+            "2 cups frozen diced hash brown potatoes",
+            "1 can (15 ounces) black beans, drained and rinsed",
+            "1/4 teaspoon salt",
+            "4 large flour tortillas",
+            "1/2 cup shredded cheddar cheese",
+            "1/4 cup salsa"
+        ],
+        "directions": [
+            "Heat the oil in a skillet over medium heat. Add the potatoes and salt, then cook according to the potato package directions until tender and browned.",
+            "Stir in the beans and cook for 3 to 5 minutes, until hot throughout.",
+            "Divide the filling among the tortillas. Add the cheese and salsa, fold in the sides, and roll each tortilla closed.",
+            "Place the burritos seam-side down in the skillet over low heat. Toast for 1 to 2 minutes per side, until the cheese melts."
+        ]
+    },
+    {
+        "title": "Campfire Quesadillas",
+        "image": "images/campfire-quesadillas.webp",
+        "ingredients": [
+            "4 medium flour tortillas",
+            "1 cup shredded cheddar cheese",
+            "1/2 cup canned black beans, drained and rinsed",
+            "1/2 cup canned corn, drained",
+            "1 tablespoon vegetable oil",
+            "1/4 cup salsa"
+        ],
+        "directions": [
+            "Place cheese, beans, and corn on one half of each tortilla, then fold the other half over the filling.",
+            "Heat a little oil in a skillet over medium-low heat.",
+            "Cook each folded tortilla for 2 to 3 minutes per side, until golden outside and hot inside. Add more oil between batches as needed.",
+            "Cut into wedges and serve with salsa."
+        ]
+    },
+    {
+        "title": "One-Pot Chili",
+        "image": "images/one-pot-chili.webp",
+        "ingredients": [
+            "1 tablespoon olive oil",
+            "1 small onion, diced",
+            "1 can (15 ounces) kidney beans, drained and rinsed",
+            "1 can (15 ounces) black beans, drained and rinsed",
+            "1 can (14.5 ounces) diced tomatoes, with their juice",
+            "1 cup vegetable broth",
+            "1 tablespoon mild chili powder",
+            "1 teaspoon ground cumin",
+            "1/4 teaspoon salt"
+        ],
+        "directions": [
+            "Heat the oil in a pot over medium heat. Add the onion and cook for about 5 minutes, until softened.",
+            "Stir in the chili powder and cumin, then cook for 30 seconds.",
+            "Add both kinds of beans, the tomatoes and their juice, the broth, and the salt.",
+            "Bring to a gentle simmer. Cook uncovered for 15 to 20 minutes, stirring occasionally, until the chili thickens. Serve hot."
+        ]
+    },
+    {
+        "title": "Campfire Nachos",
+        "image": "images/campfire-nachos.webp",
+        "ingredients": [
+            "1 teaspoon vegetable oil",
+            "6 ounces tortilla chips",
+            "1 can (15 ounces) black beans, drained and rinsed",
+            "1 cup shredded cheddar cheese",
+            "1/2 cup salsa"
+        ],
+        "directions": [
+            "Lightly oil a large skillet that has a lid.",
+            "Layer half the chips, beans, and cheese in the skillet. Repeat with the remaining chips, beans, and cheese.",
+            "Cover and cook over low heat for 8 to 12 minutes, until the cheese melts and the beans are hot. Check often to keep the bottom layer from scorching.",
+            "Remove from the heat and spoon the salsa over the nachos before serving."
+        ]
+    },
+    {
+        "title": "Lemon Chickpea Couscous",
+        "image": "images/lemon-chickpea-couscous.webp",
+        "ingredients": [
+            "1 cup instant couscous",
+            "1 cup water",
+            "1 can (15 ounces) chickpeas, drained and rinsed",
+            "2 tablespoons olive oil",
+            "2 tablespoons lemon juice",
+            "1 teaspoon dried parsley",
+            "1/4 teaspoon salt"
+        ],
+        "directions": [
+            "Bring the water, oil, and salt to a boil in a pot with a lid.",
+            "Remove the pot from the heat. Stir in the couscous and chickpeas, then cover and let stand for 5 minutes, or follow the couscous package's resting time.",
+            "Fluff the couscous with a fork. Stir in the lemon juice and parsley.",
+            "Serve warm."
+        ]
+    },
+    {
+        "title": "Apple Cinnamon Oatmeal",
+        "image": "images/apple-cinnamon-oatmeal.webp",
+        "ingredients": [
+            "1 cup old-fashioned rolled oats",
+            "2 cups water",
+            "1 small apple, cored and finely diced",
+            "1/2 teaspoon ground cinnamon",
+            "1/4 cup raisins",
+            "1 tablespoon maple syrup",
+            "1 pinch salt"
+        ],
+        "directions": [
+            "Combine the water, apple, cinnamon, and salt in a pot. Bring to a gentle boil.",
+            "Stir in the oats and raisins, then reduce the heat to low.",
+            "Simmer for 5 to 7 minutes, stirring frequently, until the oats are creamy and the apple is tender. Add a little more water if needed.",
+            "Remove from the heat, stir in the maple syrup, and serve warm."
+        ]
+    }
+]

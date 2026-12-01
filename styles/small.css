@@ -1,0 +1,201 @@
+/************************** COLOR SCHEME **************************/
+:root {
+    --color-primary: #6E2334;
+    --color-secondary: #F3E7D3;
+}
+
+/************************** BASIC STUFF **************************/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Atkinson Hyperlegible", sans-serif;
+    color: #232323;
+    background-color: #FFFFFF;
+}
+
+/************************** HEADER **************************/
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #FFFFFF;
+}
+
+header {
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 50px auto 44px;
+    align-items: center;
+    column-gap: 8px;
+    background-color: var(--color-secondary);
+}
+
+header img {
+    display: block;
+    width: 50px;
+    height: 50px;
+}
+
+header span {
+    font-family: "Newsreader", serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+/************************** NAVIGATION **************************/
+nav {
+    background-color: var(--color-primary);
+    display: none;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+nav button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    height: 100%;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--color-secondary);
+    background-color: var(--color-primary);
+    border: none;
+    padding: .8rem 10px;
+    text-align: left;
+    cursor: pointer;
+}
+
+nav button:hover,
+nav li.active button {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+nav li.active button {
+    text-decoration: underline;
+}
+
+nav.show {
+    display: block;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    cursor: pointer;
+    font-size: 2rem;
+    width: 44px;
+    height: 44px;
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+/************************** MAIN STUFF **************************/
+main {
+    padding-bottom: 1.5rem;
+}
+
+h1,
+h2 {
+    font-family: "Newsreader", serif;
+    color: var(--color-primary);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    padding: .75rem 10px;
+}
+
+/************************** RECIPE **************************/
+.recipe {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 0 10px;
+}
+
+.recipe img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.recipe h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 0 .75rem;
+}
+
+.recipe ul,
+.recipe ol {
+    margin: 0 0 1.5rem;
+    padding: 0 0 0 1.5rem;
+}
+
+.recipe li {
+    line-height: 1.6;
+    margin-bottom: .5rem;
+}
+
+/************************** SOCIAL ICONS **************************/
+.social {
+    display: flex;
+    justify-content: center;
+    column-gap: 5px;
+    margin-bottom: 1rem;
+}
+
+.social img {
+    display: block;
+    width: 22px;
+    height: 22px;
+}
+
+.social a {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+.social a:hover {
+    background-color: var(--color-secondary);
+}
+
+/************************** FOOTER **************************/
+footer {
+    background-color: var(--color-secondary);
+    color: #232323;
+    padding: 1rem 10px;
+    text-align: center;
+    font-weight: 400;
+    font-size: .9rem;
+}
+
+footer p {
+    margin: 0;
+}
